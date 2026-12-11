@@ -1,2 +1,1 @@
-# gyakorlat2
-# gyakorlat2
+Cubix Szuverén AI képzés labor fájlok
